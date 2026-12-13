@@ -1,7 +1,17 @@
 "use client";
 
 import { useState } from "react";
-import { Database, ShieldCheck, Code2, Award, X, ExternalLink } from "lucide-react";
+import {
+  Database,
+  ShieldCheck,
+  Code2,
+  Award,
+  BrainCircuit,
+  Network,
+  Wrench,
+  X,
+  ExternalLink,
+} from "lucide-react";
 
 const certificates = [
   {
@@ -41,6 +51,45 @@ const certificates = [
     skills: ["Network Security", "Threat Awareness"],
     image: "/image/1.webp",
     icon: ShieldCheck,
+  },
+  {
+    title: "Introduction to Modern AI",
+    issuer: "Cisco Networking Academy",
+    year: "2026",
+    skills: [
+      "Artificial Intelligence",
+      "Machine Learning Basics",
+      "Generative AI",
+      "Prompt Engineering",
+    ],
+    image: "/image/5.jpg", // Sesuaikan path gambar sertifikat
+    icon: BrainCircuit,
+  },
+  {
+    title: "IT Support Specialist",
+    issuer: "Cisco Networking Academy",
+    year: "2026",
+    skills: [
+      "IT Troubleshooting",
+      "Hardware & OS",
+      "Technical Support",
+      "System Maintenance",
+    ],
+    image: "/image/4.jpg", // Sesuaikan path gambar sertifikat
+    icon: Wrench,
+  },
+  {
+    title: "Networking Basics",
+    issuer: "Cisco Networking Academy",
+    year: "2026",
+    skills: [
+      "Network Fundamentals",
+      "IP Addressing",
+      "Protocols",
+      "Network Configuration",
+    ],
+    image: "/image/6.jpg", // Sesuaikan path gambar sertifikat
+    icon: Network,
   },
 ];
 
