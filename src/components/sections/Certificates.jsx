@@ -27,14 +27,14 @@ const certificates = [
     issuer: "Cisco Networking Academy × OpenEDG Python Institute",
     year: "2026",
     skills: [
-    "Python 3",
-    "Algorithmic Thinking",
-    "Python Standard Library",
-    "Debugging & Refactoring",
-    "PCAP Preparation"
-  ],
-  image: "/image/2.webp",
-  icon: Award
+      "Python 3",
+      "Algorithmic Thinking",
+      "Python Standard Library",
+      "Debugging & Refactoring",
+      "PCAP Preparation",
+    ],
+    image: "/image/2.webp",
+    icon: Award,
   },
   {
     title: "Python Programming",
@@ -89,6 +89,19 @@ const certificates = [
       "Network Configuration",
     ],
     image: "/image/6.jpg", // Sesuaikan path gambar sertifikat
+    icon: Network,
+  },
+  {
+    title: "Learn CCNA 200-301 Network Fundamentals Online",
+    issuer: "Simplilearn SkillUP",
+    year: "2026",
+    skills: [
+      "CCNA 200-301",
+      "Network Fundamentals",
+      "Routing & Switching",
+      "IP Connectivity",
+    ],
+    image: "/image/ccna.jpg", // Sesuaikan dengan nama file gambar sertifikatmu
     icon: Network,
   },
 ];

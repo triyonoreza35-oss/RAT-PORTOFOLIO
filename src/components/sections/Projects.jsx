@@ -42,6 +42,20 @@ const projects = [
     ],
     images: ["/image/jaringan.png"],
   },
+  {
+    title: "Lab Ubuntu Server Hardening (SSH, UFW & Fail2ban)",
+    description:
+      "Pembangunan dan pengamanan lab Ubuntu Server 24.04 LTS di Oracle VirtualBox menggunakan adapter NAT dan Host-Only (192.168.56.101). Mencakup SSH hardening (kunci publik Ed25519, nonaktifkan login password/root, MaxAuthTries 3), firewall UFW default-deny (hanya port 22, 80/Nginx, dan 19999 khusus subnet lokal), Fail2ban jail sshd (backend systemd), audit Nmap, simulasi brute-force, serta monitoring real-time dengan Netdata.",
+    tech: [
+      "Ubuntu Server 24.04",
+      "SSH Hardening",
+      "UFW Firewall",
+      "Fail2ban",
+      "Nginx",
+      "Netdata",
+    ],
+    images: ["/image/server1.png", "/image/server2.png", "/image/server3.png"],
+  },
 ];
 
 export default function Projects() {
@@ -398,7 +412,7 @@ const ProjectCard = React.memo(function ProjectCard({ project, isActive }) {
             {project.description}
           </p>
         </div>
-      </div>  
+      </div>
 
       {/* Tech Stack */}
       <div className="relative z-10 mt-3 pt-2.5 border-t border-slate-800/60 flex flex-wrap gap-1">
