@@ -45,7 +45,7 @@ const projects = [
   {
     title: "Lab Ubuntu Server Hardening (SSH, UFW & Fail2ban)",
     description:
-      "Pembangunan dan pengamanan lab Ubuntu Server 24.04 LTS di Oracle VirtualBox menggunakan adapter NAT dan Host-Only (192.168.56.101). Mencakup SSH hardening (kunci publik Ed25519, nonaktifkan login password/root, MaxAuthTries 3), firewall UFW default-deny (hanya port 22, 80/Nginx, dan 19999 khusus subnet lokal), Fail2ban jail sshd (backend systemd), audit Nmap, simulasi brute-force, serta monitoring real-time dengan Netdata.",
+      "Lab Ubuntu Server 24.04 LTS di VirtualBox (NAT & Host-Only 192.168.56.101) dengan SSH hardening (Ed25519), firewall UFW default-deny (port 22, 80/Nginx, 19999 lokal), Fail2ban (systemd), audit Nmap, serta monitoring Netdata.",
     tech: [
       "Ubuntu Server 24.04",
       "SSH Hardening",
